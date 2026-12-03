@@ -1,3 +1,4 @@
+import ProgressOverrideManager from '../components/ProgressOverride';
 import CertificatesPage from '@src/certificates/CertificatesPage';
 import CohortsPage from '@src/cohorts/CohortsPage';
 import CourseInfoPage from '@src/courseInfo/CourseInfoPage';
@@ -32,6 +33,7 @@ export const instructorDashboardConfig: DashboardConfig = {
     { tabId: 'special_exams', content: <SpecialExamsPage /> },
     { tabId: 'certificates', content: <CertificatesPage /> },
     { tabId: 'open_responses', content: <OpenResponsesPage /> },
+    { tabId: 'progress-override', content: <ProgressOverrideManager /> },
   ],
   routesSlotId: instructorDashboardRoutesSlotId,
   navTabsSlotId: instructorDashboardTabsSlotId,
